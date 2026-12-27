@@ -10,7 +10,9 @@ Owner: Roxanne. She wants facts kept current automatically and does not want to 
 - 5% Deposit Scheme cap: firsthomebuyers.gov.au
 - Resident tax rates: ato.gov.au (roi.py). The site uses 2027-28 rates including the 2% Medicare levy.
 - Cash rate: rba.gov.au. Vacancy: REIQ. Unit prices: Cotality Home Value Index. (inv.py, build.py, guide.html)
-- Suburb projects and prices: sub.py. Brisbane applications have a council record link: open it in the cloud browser and read Progress, Stage/Decision and dates. 492 Vulture Street and Mark Lane (DEV-2026-WGB-4763) are on the state's list, edqdad.dsdip.qld.gov.au.
+- Suburb projects and prices: sub.py. Brisbane applications have a council record link: open it in the cloud browser and read Progress, Stage/Decision and dates. 492 Vulture Street (view 1775) and Mark Lane (view 1838) are on the state's list, edqdad.dsdip.qld.gov.au.
+
+- Gold Coast projects: no council links yet, so search each project by name for the latest news, builder and developer page every run. Check it is for sale and not build to rent.
 
 ## Rules
 1. Change a fact only when an official or original source page, opened in this run, states the new figure. Never from memory, a search snippet or a guess.
