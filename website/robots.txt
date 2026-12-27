@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://offplanapartments.com.au/sitemap.xml

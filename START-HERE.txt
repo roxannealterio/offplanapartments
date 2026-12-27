@@ -1,0 +1,30 @@
+OFF PLAN APARTMENTS: GETTING THE SITE LIVE
+
+PART 1. THE DOMAIN
+1. Search "Off Plan Apartments" on ASIC (business names) and IP Australia (trade marks).
+2. If nothing close comes up, buy offplanapartments.com.au at ventraip.com.au. Have your ABN ready.
+
+PART 2. THE WEBSITE (use a computer)
+3. Make a free account at netlify.com.
+4. Add new project > import from GitHub > pick "offplanapartments". Leave the settings as they are and deploy.
+5. In that project open Forms and click "Enable form detection".
+6. Open Deploys > Trigger deploy > Deploy site. Netlify only finds the forms on the next deploy.
+7. Forms > Submission notifications > Add notification > Email. Enter the email you want leads sent to.
+
+PART 3. CONNECT THE DOMAIN
+8. In Netlify open Domain management and add offplanapartments.com.au.
+9. Netlify shows you the settings to enter. Put them into the domain's settings on VentraIP. It can take a few hours to start working.
+
+PART 4. TEST IT BEFORE YOU ADVERTISE
+10. On your phone, ask for the free guide using your own details. Check the guide opens and the lead lands in your inbox.
+11. Do the same with the buyer plan and the contact form.
+
+PART 5. THE AUTOMATIC EMAIL (optional, do it once the site works)
+12. Make a free account at mailerlite.com and create a form.
+13. Paste in the emails from automatic-emails.txt.
+14. Send Claude the form's embed code to connect it. Until then, people still get the guide on screen, just not by email.
+
+PART 6. GOOGLE
+15. Add the site to Google Search Console (free) and submit this address: https://offplanapartments.com.au/sitemap.xml
+
+Don't open the pages straight from the folder. Links and forms only work once the site is online.

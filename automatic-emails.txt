@@ -1,0 +1,53 @@
+AUTOMATIC EMAILS
+Paste these into your email tool. {$name} is MailerLite's tag for the first name.
+The links work once the site is live. Add your phone, or delete that line.
+
+------------------------------------------------------------
+EMAIL 1: send straight away, to everyone who asks for the guide
+Subject: Your off the plan buyer guide
+
+Hi {$name},
+
+Thanks for asking for the guide. Here it is: https://offplanapartments.com.au/off-the-plan-buyer-guide.pdf
+
+If you only read one page, make it page 3. Those 12 questions are worth taking to a solicitor before you sign anything.
+
+If you'd like to see your own stamp duty, deposit and loan estimate, it takes about a minute: https://offplanapartments.com.au/buyer-plan/
+
+Any questions, just reply to this email. We read every reply.
+
+Off Plan Apartments
+offplanapartments.com.au
+[Phone]
+
+------------------------------------------------------------
+EMAIL 2: three days later, only to people who ticked "Email me about suitable new releases"
+Subject: The cost most buyers miss
+
+Hi {$name},
+
+When you buy off the plan, the bank values the home near the end, not when you sign. If it comes in 5% under on a $700,000 apartment, that's $35,000 you'd need to cover yourself.
+
+It doesn't happen to everyone, but it's worth having a buffer. Page 2 of the guide has space to work out yours.
+
+Would it help to talk it through? Reply with a good time and we'll call you.
+
+Off Plan Apartments
+offplanapartments.com.au
+
+------------------------------------------------------------
+EMAIL 3: a week after email 2, same people as email 2
+Subject: What are you looking for?
+
+Hi {$name},
+
+We'd like to only send you places that suit, so three quick questions:
+
+1. Which suburbs do you like?
+2. How many bedrooms?
+3. What's the most you'd want to pay?
+
+Just hit reply. If you're not looking any more, no problem, you can unsubscribe below.
+
+Off Plan Apartments
+offplanapartments.com.au
